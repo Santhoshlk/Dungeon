@@ -16,6 +16,10 @@ public:
 	ARoomBase();
 	virtual void Tick(float DeltaTime) override;
 
+
+	UPROPERTY(VisibleAnywhere, Category = "Components")
+	USceneComponent* ExitPointsFolder;
+
 protected:
 	
 	virtual void BeginPlay() override;
@@ -32,8 +36,6 @@ protected:
 	UPROPERTY(VisibleAnywhere, Category = "Components")
 	USceneComponent* OverlapFolder;
 
-	UPROPERTY(VisibleAnywhere, Category ="Components")
-	USceneComponent* ExitPointsFolder;
 
 	UPROPERTY(VisibleAnywhere,category = "Components")
 	class UStaticMeshComponent* FloorBase_1;

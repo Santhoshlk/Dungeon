@@ -32,6 +32,15 @@ public:
 
 	UPROPERTY(VisibleAnywhere, Category = "Components")
 	class UStaticMeshComponent* StaticActor;
+
+	UPROPERTY(EditAnywhere ,Category="Exits")
+	TArray<USceneComponent*> Exits;
+
+	UPROPERTY(EditAnywhere, Category = "Entrance")
+
+	TArray<USceneComponent*> Entrance;
+
+	void spawnNextRoom();
 protected:
 	
 	virtual void BeginPlay() override;
